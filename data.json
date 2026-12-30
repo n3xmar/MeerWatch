@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-29T16:02:40.384Z",
-  "count": 80,
+  "generated_at": "2026-12-30T08:49:38.473Z",
+  "count": 94,
   "items": [
+    {
+      "id": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published_at": "2026-12-30T05:18:45.000Z",
+      "content": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\n\n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+      "category": "Exploit/Zero-day",
+      "importance": 10,
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known…"
+    },
     {
       "id": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
       "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
@@ -25,6 +37,30 @@
       "category": "Exploit/Zero-day",
       "importance": 10,
       "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as…"
+    },
+    {
+      "id": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "title": "CVE-2026-52728: pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "source": "CISA KEV",
+      "type": "vuln",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "content": "pluginsGLPI GenericObject. pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "category": "Exploit/Zero-day",
+      "importance": 10,
+      "summary": "pluginsGLPI GenericObject. pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update…"
+    },
+    {
+      "id": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published_at": "2026-12-29T19:17:32.000Z",
+      "content": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "category": "Breach/Incident",
+      "importance": 9,
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication."
     },
     {
       "id": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
@@ -73,6 +109,18 @@
       "category": "Exploit/Zero-day",
       "importance": 9,
       "summary": "Rocket Software Rocket Terminal Emulator. Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a…"
+    },
+    {
+      "id": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published_at": "2026-12-29T20:36:45.000Z",
+      "content": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "category": "Exploit/Zero-day",
+      "importance": 8,
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers."
     },
     {
       "id": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
@@ -135,6 +183,42 @@
       "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company…"
     },
     {
+      "id": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "title": "CVE-2026-161211: Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "source": "CISA KEV",
+      "type": "vuln",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "content": "Validator Nu.Validator. Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "category": "Exploit/Zero-day",
+      "importance": 8,
+      "summary": "Validator Nu.Validator. Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an…"
+    },
+    {
+      "id": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "title": "CVE-2020-15175: Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "source": "CISA KEV",
+      "type": "vuln",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "content": "GLPI Project / Teclib GLPI. Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "category": "Exploit/Zero-day",
+      "importance": 8,
+      "summary": "GLPI Project / Teclib GLPI. Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can…"
+    },
+    {
+      "id": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "title": "CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "source": "CISA KEV",
+      "type": "vuln",
+      "published_at": "2026-12-29T00:00:00.000Z",
+      "content": "CAREL boss Supervisors. CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "category": "Exploit/Zero-day",
+      "importance": 8,
+      "summary": "CAREL boss Supervisors. CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials…"
+    },
+    {
       "id": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
       "title": "CVE-2026-152654: SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
@@ -169,6 +253,66 @@
       "category": "Vulnerability",
       "importance": 7,
       "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The…"
+    },
+    {
+      "id": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published_at": "2026-12-30T08:22:42.000Z",
+      "content": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.\nThe post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+      "category": "Vulnerability",
+      "importance": 6,
+      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM."
+    },
+    {
+      "id": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published_at": "2026-12-30T07:23:20.000Z",
+      "content": "ezTaxReturn provides online services for preparing and filing federal and state tax returns.\nThe post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek.",
+      "category": "Breach/Incident",
+      "importance": 6,
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns."
+    },
+    {
+      "id": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published_at": "2026-12-30T02:38:42.000Z",
+      "content": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.\n\nThe demo gave visitors administrator credentials for",
+      "category": "Breach/Incident",
+      "importance": 6,
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way…"
+    },
+    {
+      "id": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs on Security",
+      "type": "news",
+      "published_at": "2026-12-29T23:17:21.000Z",
+      "content": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+      "category": "Policy/Other",
+      "importance": 6,
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security.…"
+    },
+    {
+      "id": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published_at": "2026-12-29T16:11:48.000Z",
+      "content": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.\n\n\"The attacker exploited a vulnerability involving an employee",
+      "category": "Breach/Incident",
+      "importance": 6,
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber…"
     },
     {
       "id": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
@@ -301,6 +445,78 @@
       "category": "Malware/Ransomware",
       "importance": 6,
       "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The…"
+    },
+    {
+      "id": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published_at": "2026-12-30T08:14:11.000Z",
+      "content": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "category": "Vulnerability",
+      "importance": 5,
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the…"
+    },
+    {
+      "id": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published_at": "2026-12-30T07:57:59.000Z",
+      "content": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.\n\nThe stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+      "category": "Malware/Ransomware",
+      "importance": 5,
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than…"
+    },
+    {
+      "id": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published_at": "2026-12-29T17:58:28.000Z",
+      "content": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.\nThe post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
+      "category": "Breach/Incident",
+      "importance": 5,
+      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models."
+    },
+    {
+      "id": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published_at": "2026-12-29T16:32:43.000Z",
+      "content": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "category": "Breach/Incident",
+      "importance": 5,
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month."
+    },
+    {
+      "id": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published_at": "2026-12-29T16:11:45.000Z",
+      "content": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+      "category": "Policy/Other",
+      "importance": 5,
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a…"
+    },
+    {
+      "id": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published_at": "2026-12-29T16:07:53.000Z",
+      "content": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+      "category": "Vulnerability",
+      "importance": 5,
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.…"
     },
     {
       "id": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
@@ -531,16 +747,76 @@
       "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information."
     },
     {
-      "id": "https://kitploit.com/en/tools/github/ionavel/wpsplinter-askey",
-      "title": "New tool: WPSplinter-askey",
-      "url": "https://kitploit.com/en/tools/github/ionavel/wpsplinter-askey",
+      "id": "https://kitploit.com/en/posts/cloudquery-8b20ecd4f2caa4d0",
+      "title": "Release: cloudquery plugins-destination-bigquery-v4.10.0",
+      "url": "https://kitploit.com/en/posts/cloudquery-8b20ecd4f2caa4d0",
       "source": "Kitploit",
       "type": "tool",
-      "published_at": "2026-12-27T06:45:03.000Z",
-      "content": "Port of WPSplinter (Broadcom WPS RCE) to the Askey RTF3505VW — Movistar GPON HGU router. Unauthenticated Wi-Fi takeover + root bind shell in one shot.",
+      "published_at": "2026-12-30T06:12:49.000Z",
+      "content": "Data pipelines for cloud config and security data. Build cloud asset inventory, CSPM, FinOps, and vulnerability management solutions. Extract from AWS, Azure, GCP, and 70+ cloud and SaaS sources.",
       "category": "Tool",
-      "importance": 5,
-      "summary": "Port of WPSplinter (Broadcom WPS RCE) to the Askey RTF3505VW — Movistar GPON HGU router. Unauthenticated Wi-Fi takeover + root bind shell in one shot."
+      "importance": 4,
+      "summary": "Data pipelines for cloud config and security data. Build cloud asset inventory, CSPM, FinOps, and vulnerability management solutions. Extract from AWS, Azure, GCP, and 70+ cloud and SaaS sources."
+    },
+    {
+      "id": "https://kitploit.com/en/posts/darling-bc641dc64cfacd61",
+      "title": "Release: darling ci--native-arm64",
+      "url": "https://kitploit.com/en/posts/darling-bc641dc64cfacd61",
+      "source": "Kitploit",
+      "type": "tool",
+      "published_at": "2026-12-30T02:12:39.000Z",
+      "content": "Darwin/macOS emulation layer for Linux",
+      "category": "Tool",
+      "importance": 4,
+      "summary": "Darwin/macOS emulation layer for Linux"
+    },
+    {
+      "id": "https://kitploit.com/en/tools/github/nrvxvn/vsaudit",
+      "title": "New tool: vsaudit",
+      "url": "https://kitploit.com/en/tools/github/nrvxvn/vsaudit",
+      "source": "Kitploit",
+      "type": "tool",
+      "published_at": "2026-12-30T00:07:51.000Z",
+      "content": "Command-line framework for VoIP/SIP security auditing: network and host scanning, extension enumeration and bruteforce, known-vulnerability checks with exploitation, and live traffic capture.",
+      "category": "Tool",
+      "importance": 4,
+      "summary": "Command-line framework for VoIP/SIP security auditing: network and host scanning, extension enumeration and bruteforce, known-vulnerability checks with exploitation, and live traffic capture."
+    },
+    {
+      "id": "https://kitploit.com/en/posts/skyvern-33e411292a6dad2f",
+      "title": "Release: skyvern v1.0.60",
+      "url": "https://kitploit.com/en/posts/skyvern-33e411292a6dad2f",
+      "source": "Kitploit",
+      "type": "tool",
+      "published_at": "2026-12-29T22:12:12.000Z",
+      "content": "Automate browser based workflows with AI",
+      "category": "Tool",
+      "importance": 4,
+      "summary": "Automate browser based workflows with AI"
+    },
+    {
+      "id": "https://kitploit.com/en/tools/github/kpdyer/dualcoll",
+      "title": "New tool: dualcoll",
+      "url": "https://kitploit.com/en/tools/github/kpdyer/dualcoll",
+      "source": "Kitploit",
+      "type": "tool",
+      "published_at": "2026-12-29T19:12:01.000Z",
+      "content": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "category": "Tool",
+      "importance": 4,
+      "summary": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0"
+    },
+    {
+      "id": "https://kitploit.com/en/posts/instaloader-517ad6a21af147a1",
+      "title": "Release: instaloader v4.16.2",
+      "url": "https://kitploit.com/en/posts/instaloader-517ad6a21af147a1",
+      "source": "Kitploit",
+      "type": "tool",
+      "published_at": "2026-12-29T18:11:22.000Z",
+      "content": "Download pictures (or videos) along with their captions and other metadata from Instagram.",
+      "category": "Tool",
+      "importance": 4,
+      "summary": "Download pictures (or videos) along with their captions and other metadata from Instagram."
     },
     {
       "id": "https://kitploit.com/en/posts/bitcoin-e9bd584b5facd15d",
@@ -759,18 +1035,6 @@
       "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs."
     },
     {
-      "id": "https://kitploit.com/en/tools/github/iamphasm/breacher",
-      "title": "New tool: breacher",
-      "url": "https://kitploit.com/en/tools/github/iamphasm/breacher",
-      "source": "Kitploit",
-      "type": "tool",
-      "published_at": "2026-12-27T00:44:09.000Z",
-      "content": "Command-line tool that queries the BreachDirectory API to look up breached credentials by email, username, password, or domain, and auto-cracks SHA-1 hashes via weakpass.com.",
-      "category": "Tool",
-      "importance": 4,
-      "summary": "Command-line tool that queries the BreachDirectory API to look up breached credentials by email, username, password, or domain, and auto-cracks SHA-1 hashes via weakpass.com."
-    },
-    {
       "id": "https://isc.sans.edu/diary/rss/33658",
       "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;",
       "url": "https://isc.sans.edu/diary/rss/33658",
@@ -865,102 +1129,6 @@
       "category": "Tool",
       "importance": 3,
       "summary": "SOCMINT Toys: one search across 29 social media sources. Finds linked accounts and builds a relationship graph, timeline, identity matching and reports. #OSINTforGood"
-    },
-    {
-      "id": "https://kitploit.com/en/tools/github/osintcommunity/signaltoys",
-      "title": "New tool: signaltoys",
-      "url": "https://kitploit.com/en/tools/github/osintcommunity/signaltoys",
-      "source": "Kitploit",
-      "type": "tool",
-      "published_at": "2026-12-27T08:44:44.000Z",
-      "content": "Signal Toys: local SIGINT / OSINT workbench. Wi-Fi, Bluetooth, cell towers, cameras, ADS-B aircraft, satellites, ships and RF networks on one map. Many sources need no API key. #OSINTforGood",
-      "category": "Tool",
-      "importance": 3,
-      "summary": "Signal Toys: local SIGINT / OSINT workbench. Wi-Fi, Bluetooth, cell towers, cameras, ADS-B aircraft, satellites, ships and RF networks on one map. Many sources need no API key. #OSINTforGood"
-    },
-    {
-      "id": "https://kitploit.com/en/tools/github/osintcommunity/phoneinto",
-      "title": "New tool: phoneinto",
-      "url": "https://kitploit.com/en/tools/github/osintcommunity/phoneinto",
-      "source": "Kitploit",
-      "type": "tool",
-      "published_at": "2026-12-27T07:44:38.000Z",
-      "content": "Terminal OSINT tool for phone numbers: resolves carrier, line type, WhatsApp Business names, verified web mentions and risk signals, and exports HTML, CSV, JSON or Markdown reports.",
-      "category": "Tool",
-      "importance": 3,
-      "summary": "Terminal OSINT tool for phone numbers: resolves carrier, line type, WhatsApp Business names, verified web mentions and risk signals, and exports HTML, CSV, JSON or Markdown reports."
-    },
-    {
-      "id": "https://kitploit.com/en/tools/github/burakdurukan/mftdigger",
-      "title": "New tool: MFTDigger",
-      "url": "https://kitploit.com/en/tools/github/burakdurukan/mftdigger",
-      "source": "Kitploit",
-      "type": "tool",
-      "published_at": "2026-12-27T05:44:20.000Z",
-      "content": "NTFS $MFT triage for incident responders: dump, search and export from images, live volumes or a collected $MFT. Pure Python, no dependencies.",
-      "category": "Tool",
-      "importance": 3,
-      "summary": "NTFS $MFT triage for incident responders: dump, search and export from images, live volumes or a collected $MFT. Pure Python, no dependencies."
-    },
-    {
-      "id": "https://kitploit.com/en/tools/github/italianconcerto/roguelm",
-      "title": "New tool: roguelm",
-      "url": "https://kitploit.com/en/tools/github/italianconcerto/roguelm",
-      "source": "Kitploit",
-      "type": "tool",
-      "published_at": "2026-12-27T04:44:18.000Z",
-      "content": "Refusal removal for open-weight LLMs by rotating MLP neurons",
-      "category": "Tool",
-      "importance": 3,
-      "summary": "Refusal removal for open-weight LLMs by rotating MLP neurons"
-    },
-    {
-      "id": "https://kitploit.com/en/tools/github/gh-account77783/coding-agent-firewall",
-      "title": "New tool: coding-agent-firewall",
-      "url": "https://kitploit.com/en/tools/github/gh-account77783/coding-agent-firewall",
-      "source": "Kitploit",
-      "type": "tool",
-      "published_at": "2026-12-27T03:44:12.000Z",
-      "content": "ai-safety, llm-security, coding-agents, claude-code, codex, opencode",
-      "category": "Tool",
-      "importance": 3,
-      "summary": "ai-safety, llm-security, coding-agents, claude-code, codex, opencode"
-    },
-    {
-      "id": "https://kitploit.com/en/tools/github/flesh91/httpsapsan",
-      "title": "New tool: httpsapsan",
-      "url": "https://kitploit.com/en/tools/github/flesh91/httpsapsan",
-      "source": "Kitploit",
-      "type": "tool",
-      "published_at": "2026-12-27T02:44:18.000Z",
-      "content": "Open source HTTP(S) traffic inspector for Android, no computer needed: capture, decrypt, edit, mock and replay app requests, find security issues, export to Postman and HAR. Root is optional. SSL pinning bypass in Premium (root, beta)",
-      "category": "Tool",
-      "importance": 3,
-      "summary": "Open source HTTP(S) traffic inspector for Android, no computer needed: capture, decrypt, edit, mock and replay app requests, find security issues, export to Postman and HAR. Root is optional. SSL…"
-    },
-    {
-      "id": "https://kitploit.com/en/posts/hackbrowserdata-3af2aadd45886e4d",
-      "title": "Release: HackBrowserData v1.3.0",
-      "url": "https://kitploit.com/en/posts/hackbrowserdata-3af2aadd45886e4d",
-      "source": "Kitploit",
-      "type": "tool",
-      "published_at": "2026-12-27T02:03:20.000Z",
-      "content": "Decrypt and export passwords, cookies, history and more from all major browsers on Windows, macOS and Linux.",
-      "category": "Tool",
-      "importance": 3,
-      "summary": "Decrypt and export passwords, cookies, history and more from all major browsers on Windows, macOS and Linux."
-    },
-    {
-      "id": "https://kitploit.com/en/tools/github/2chil/pentestorbit",
-      "title": "New tool: PentestOrbit",
-      "url": "https://kitploit.com/en/tools/github/2chil/pentestorbit",
-      "source": "Kitploit",
-      "type": "tool",
-      "published_at": "2026-12-27T01:44:28.000Z",
-      "content": "Browser-local DRAFT penetration test report builder — CVSS 3.1/4.0 calculator, CWE/OWASP, evidence screenshots, severity chart, print-to-PDF report and Markdown export. Zero upload.",
-      "category": "Tool",
-      "importance": 1,
-      "summary": "Browser-local DRAFT penetration test report builder — CVSS 3.1/4.0 calculator, CWE/OWASP, evidence screenshots, severity chart, print-to-PDF report and Markdown export. Zero upload."
     }
   ]
 }
